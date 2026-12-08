@@ -154,3 +154,43 @@ Output: `titration.png`
 This lab demonstrated how numerical optimization and root-finding methods can be applied to mathematical and chemical problems.
 
 Newton's method and SLSQP produced consistent results for chemical equilibrium, while numerical differentiation allowed the equivalence point of a titration curve to be identified.
+
+# PW3 — Data, Distributions, Testing, and Causation
+
+## Objective
+
+The objective of PW3 is to analyse two datasets using Python, Pandas, Matplotlib, and SciPy. The analysis includes descriptive statistics, visualisation of distributions, normality testing, comparison of groups, correlation analysis, and investigation of confounding variables.
+
+## Dataset 1 — Heart Disease (Cleveland)
+
+### Task 1 — Load and explore the data
+
+The Heart Disease dataset contains 303 patients.
+
+The data was loaded using Pandas. The first five rows, dataset dimensions, column names, descriptive statistics, and missing values were examined.
+
+The `target` column identifies whether a patient has heart disease:
+
+- `target = 0`: No heart disease (164 patients).
+- `target = 1`: Heart disease (139 patients).
+
+The four continuous variables selected for analysis were:
+
+- `age`: Patient age.
+- `chol`: Cholesterol level.
+- `trestbps`: Resting blood pressure.
+- `thalach`: Maximum heart rate.
+
+### Task 2 — Visualise the distributions
+
+Histograms were created for all four continuous variables.
+
+The histograms show how frequently different values occur in the dataset and help identify the shape, spread, and possible asymmetry of each distribution.
+
+The four histograms are saved in `PW3/heart_distributions.png`.
+
+### Task 3 — Test for normality
+
+The Shapiro–Wilk test was used to investigate whether the four continuous variables follow a normal distribution.
+
+The null hypothesis (H0) is that the data comes
